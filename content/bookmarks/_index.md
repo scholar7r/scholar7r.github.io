@@ -15,3 +15,7 @@ title = "书签"
 > 作者在文末提到：
 >
 > "If you didn't get on it right now you'd be left behind."
+
+- [Writing an OS in Rust](https://os.phil-opp.com)
+
+> 使用 Rust 实现一个操作系统。
